@@ -35,7 +35,7 @@ pip install -r requirements.txt
 ### 3. ConfigurationFor security, this project uses environment variables. Create a .env file in the root directory:
 
 ```bash
-JIRA_URL=[https://your-domain.atlassian.net](https://your-domain.atlassian.net)
+JIRA_URL=https://your-domain.atlassian.net
 JIRA_EMAIL=your-email@example.com
 JIRA_API_TOKEN=your-api-token-here
 ```
