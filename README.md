@@ -2,7 +2,7 @@
 
 A Python-based utility to extract data from Jira via the REST API. This tool allows you to execute JQL (Jira Query Language) queries and export the results into structured CSV or JSON formats for reporting and analysis.
 
-## 🚀 Features
+## Features
 
 - **JQL Integration**: Use any valid Jira Query Language string to filter data.
 - **Multi-format Export**: Supports both CSV and JSON output.
@@ -25,7 +25,7 @@ Ensure you have Python 3.8+ installed.
 
 ```bash
 # Clone the repository
-git clone [https://github.com/serhii-chabanov/jira-data-exporter.git](https://github.com/serhii-chabanov/jira-data-exporter.git)
+git clone ...
 cd jira-data-exporter
 
 # Install required packages
